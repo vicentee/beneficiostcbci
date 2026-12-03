@@ -220,10 +220,9 @@ footer a{color:var(--muted)}
 li.flash{animation:flash 2.6s ease-out}
 @keyframes flash{0%,35%{background:color-mix(in srgb,var(--accent) 16%,transparent);box-shadow:0 0 0 8px color-mix(in srgb,var(--accent) 16%,transparent)}100%{background:transparent;box-shadow:0 0 0 8px transparent}}
 </style>
+
 </head>
 <body>
-
-
 <div class="wrap">
   <header class="top">
     <h1 id="appTitle">Descuentos Bci</h1>
@@ -270,123 +269,145 @@ const R='Restaurantes',F='Café y comida rápida',S='Súper y delivery',B='Benci
 const DATA=[
 // Restaurantes RM, un día
 ['Danés Bar & Restaurant',R,'40%',[1],'C','$40.000','Las Condes'],
-['La Fabbrica',R,'40%',[1],'C','$40.000','La Reina · Lo Barnechea'],
+['Je Suis Raclette',R,'20%',[1],'CD','$20.000','Las Condes'],
+['Lumière Bistró',R,'20%',[1],'CD','$40.000','Las Condes'],
+['Pollería Lorets',R,'20%',[1],'CD','$20.000','Peñalolén · La Florida · Ñuñoa'],
 ['The Courtner',R,'40%',[1],'C','$40.000','Las Condes'],
 ['Tigre Bravo',R,'40%',[1],'C','$40.000','Maipú'],
-['Lumière Bistró',R,'20%',[1],'CD','$40.000','Las Condes'],
 ['Barra de Pickles',R,'40%',[2],'C','$40.000','Ñuñoa'],
-['Kleine Kneipe',R,'40%',[2],'C','$40.000','Ñuñoa'],
-['La Casa Vieja',R,'40%',[2],'C','$40.000','Vitacura'],
-['Lin Lan',R,'40%',[2],'C','$40.000','Las Condes'],
-['Momiji Ramen',R,'30%',[2],'C','$30.000','Recoleta'],
 ['Calle y Barrio',R,'40%',[2],'CD','$40.000','Providencia'],
+['Cochinita Taquería',R,'20%',[2],'CD','$20.000','Santiago'],
 ['Inari Sushi',R,'20%',[2],'CD','$20.000','San Miguel'],
-['PastaMore',R,'20%',[2],'CD','$20.000','Vitacura'],
+['Kleine Kneipe',R,'40%',[2],'C','$40.000','Ñuñoa'],
+['Momiji Ramen',R,'30%',[2],'C','$30.000','Recoleta'],
 ['Santa Hamburguesa',R,'20%',[2],'CD','$20.000','Providencia'],
+['Tropicalia Beer Garden',R,'40%',[2],'C','$40.000','Vitacura'],
 ['Bar Italia',R,'40%',[3],'C','$40.000','Providencia'],
+['Bar Keller',R,'40%',[3],'C','$40.000','Providencia'],
+['Casa Vitalis',R,'20%',[3],'CD','$20.000','Vitacura'],
 ['Danubio Azul',R,'40%',[3],'C','$40.000','Las Condes'],
 ['Diksabaa Shawarmas',R,'40%',[3],'C','$40.000','Peñalolén'],
+['El Quincho del Cacho',R,'40%',[3],'C','$40.000','Puente Alto · Cerrillos · San Bernardo'],
+['El Taringa',R,'40%',[3],'C','$40.000','Vitacura'],
 ['La Chimba',R,'40%',[3],'C','$40.000','Providencia'],
 ['Lao Lao Foods',R,'40%',[3],'C','$40.000','Providencia'],
-['Los Vikingos',R,'40%',[3],'C','$40.000','Santiago Centro'],
-["Ocean Pacific's",R,'40%',[3],'C','$40.000','Santiago'],
-['Raffaella',R,'40%',[3],'C','$40.000','Las Condes'],
 ['Misky Mikuy',R,'40%',[3],'C','$40.000','La Reina'],
 ['Tres Valles',R,'40%',[3],'C','$40.000','Santiago'],
-['Casa Vitalis',R,'20%',[3],'CD','$20.000','Vitacura'],
-['AC Kitchen',R,'40%',[4],'C','$100.000','Providencia'],
-['Caoba Bar',R,'40%',[4],'C','$40.000','Vitacura'],
-['Entre Cavas y Ladrillos',R,'40%',[4],'C','$40.000','San Miguel'],
-['Guachita Culebra',R,'40%',[4],'C','$40.000','Providencia'],
-['Restobar Bravos',R,'40%',[4],'C','$40.000','Peñalolén'],
-['Tera Restoran',R,'40%',[4],'C','$40.000','Providencia'],
+['AC Kitchen',R,'40%',[4],'C','$100.000','Providencia','Restaurante del AC Hotel Marriott. Bci lo marca con cortesía'],
+['Do Sushi',R,'40%',[4],'C','$40.000','Providencia'],
 ['Hijo del Inca',R,'40%',[4],'CD','$40.000','La Reina · Providencia'],
-['La Vermutería del Pobre',R,'20%',[4],'CD','Sin tope','Providencia · Las Condes'],
-['Vermut',R,'20%',[4],'CD','Sin tope','Providencia'],
-['Siete Negronis',R,'20%',[4],'CD','Sin tope','Vitacura'],
-['OIA',R,'20%',[4,5,6],'CD','$20.000','Vitacura'],
-['Anima Cocktail Lab',R,'40%',[5],'C','$40.000','Providencia (Bellavista)'],
-['Gueros',R,'40%',[5],'C','$40.000','Providencia y Ñuñoa'],
-['Hitomi',R,'40%',[5],'C','$40.000','Providencia'],
-['Kechua',R,'40%',[5],'C','$40.000','Providencia (Bellavista)'],
-['Omar Khayyam',R,'40%',[5],'C','$40.000','Recoleta'],
-['The Greens',R,'40%',[5],'C','$40.000','Las Condes'],
-['Wayna',R,'40%',[5],'C','$40.000','La Florida','También 20% con débito, sin tope'],
-['Al Pesto',R,'40%',[6],'C','$40.000','Chicureo'],
+['Mr. Sabroso',R,'40%',[4],'C','$40.000','Ñuñoa'],
+['Restobar Bravos',R,'40%',[4],'C','$40.000','Peñalolén'],
+['Siete Negronis',R,'20%',[4],'CD','Sin tope','Providencia'],
+['Anima Cocktail Lab',R,'40%',[5],'C','$40.000','Providencia'],
+['Cívico',R,'40%',[5],'C','$40.000','Santiago · Las Condes'],
+['Gueros',R,'40%',[5],'C','$40.000','Providencia · Ñuñoa'],
+['Kechua',R,'40%',[5],'C','$40.000','Vitacura · Ñuñoa · Providencia'],
+['La Parrilla del Guatón Jerez',R,'40%',[5],'C','$40.000','Vitacura · Lo Barnechea'],
+['Quñi Chile',R,'40%',[5],'C','$40.000','Santiago'],
+['Rishtedar',R,'40%',[5],'C','$40.000','Providencia · Vitacura · La Reina · Lo Barnechea'],
+['Wayna',R,'40%',[5],'C','$40.000','La Florida'],
+['Casa Roche',R,'40%',[6],'C','$40.000','Santiago'],
+["Ciro's Bar Isidora",R,'40%',[6],'C','$40.000','Las Condes'],
 ['El Club del Ramen',R,'40%',[6],'C','$40.000','Huechuraba'],
+['Espacio Camposano',R,'20%',[6],'C','$20.000','Buin'],
 ['Oporto',R,'40%',[6],'C','$40.000','Las Condes'],
+['Ruca Bar',R,'40%',[6],'C','$40.000','Providencia'],
 ['Rugendas',R,'40%',[6],'C','$40.000','Las Condes'],
-['Soho Thai',R,'40%',[6],'C','$40.000','Las Condes'],
 ['The Bistró',R,'40%',[6],'C','$40.000','Las Condes'],
-['Kanpai',R,'40%',[2],'C','$40.000','Pichilemu'],
-['Vino Bello',R,'40%',[2],'C','$40.000','Santa Cruz'],
-['Bocas del Mar',R,'40%',[5],'C','$40.000','Pichilemu'],
-['Guayaquil Fusión',R,'20%',[7],'CD','$40.000','Las Condes'],
+['Al Pesto',R,'40%',[7],'C','$40.000','Chicureo'],
+['Eskenazo',R,'40%',[7],'C','$40.000','Pirque'],
 ['Bar La Trova',R,'20%',[0],'CD','$20.000','Santiago'],
 ['Cava & Barrica',R,'20%',[0],'CD','$20.000','Santiago'],
 ['El Café Rosa',R,'20%',[0],'CD','$20.000','Vitacura · Peñalolén · Colina · Providencia'],
 ['Roof Burger',R,'20%',[0],'CD','$20.000','Vitacura · Peñalolén · Chicureo'],
+['Trattoria al Dente',R,'20%',[0],'CD','$20.000','Santiago'],
+// Ruta del Brunch (Región Metropolitana)
+['La Foresta Coffee',R,'40%',[1],'C','$40.000','Providencia','Ruta del Brunch'],
+['Living Café',R,'40%',[1],'C','$40.000','Las Condes','Ruta del Brunch'],
+['Casa Mo',R,'40%',[2],'C','$40.000','Vitacura','Ruta del Brunch'],
+['Tencha Matcheria',R,'40%',[2],'C','$40.000','Ñuñoa','Ruta del Brunch'],
+['Libertario Coffee',R,'40%',[3],'C','$40.000','Vitacura','Ruta del Brunch'],
+['Batard',R,'40%',[3],'C','$40.000','Providencia','Ruta del Brunch'],
+['Viasanto',R,'40%',[4],'C','$40.000','Las Condes','Ruta del Brunch'],
+['Norai',R,'40%',[4],'C','$40.000','Providencia','Ruta del Brunch'],
+["Nana's Fruit",R,'40%',[5],'C','$40.000','Providencia','Ruta del Brunch'],
+['Pascucci',R,'40%',[5],'C','$40.000','Las Condes','Ruta del Brunch'],
+['Portokali',R,'40%',[6],'C','$40.000','Vitacura','Ruta del Brunch'],
+['La Jungla Store',R,'40%',[6],'C','$40.000','Providencia','Ruta del Brunch'],
+['Bassotto Café',R,'40%',[7],'C','$40.000','Las Condes','Ruta del Brunch'],
+['The Tearapy House',R,'40%',[7],'C','$40.000','Vitacura','Ruta del Brunch'],
+// Restaurantes cerca de Matanzas
+['Kanpai',R,'40%',[2],'C','$40.000','Pichilemu'],
+['Bocas del Mar',R,'40%',[5],'C','$40.000','Pichilemu'],
+['La Loba',R,'40%',[7],'C','$40.000','Pichilemu'],
 // Restaurantes RM, varios días
-['De Barrio',R,'40%',[1,2,3,4],'CD','$40.000','Barrio Italia'],
+['Misoya',R,'20%',[1,2],'CD','$20.000','Recoleta · Las Condes · Maipú'],
+['Sangucherías Gorilas',R,'20%',[1,2],'CD','$30.000','Las Condes · San Miguel'],
 ['La Santoría',R,'40%',[1,2,7],'CD','$40.000','Providencia'],
-['Impasto Restobar',R,'40%',[3,5],'CD','$40.000','Providencia'],
-['Bar Porfirio',R,'25%',[2,3,4,5,6],'CD','$50.000','Providencia'],
-['Expendio',R,'25%',[2,3,4,5,6],'CD','$50.000','Providencia'],
-['Zía Bistró & Café',R,'20%',[1,2,3],'CD','$20.000','Lo Barnechea'],
-['Sabor y Aroma',R,'20%',[1,2,3,4,5],'CD','$20.000','Lo Barnechea'],
-['China 365',R,'20%',[1,3,4,5],'CD','Sin tope','Lo Barnechea'],
-['Marliz Café',R,'20%',[1,2,3],'CD','$50.000','Vitacura'],
-['Zulu Kitchen & Bar',R,'20%',[1,2,3],'CD','$20.000','Vitacura'],
 ['Danubio Azul',R,'20%',[1,2,3],'CD','$40.000','Las Condes'],
-['Antonella Bar',R,'20%',[7,1,2,3],'CD','Sin tope','Vitacura · Las Condes'],
-['Da Radda',R,'20%',[5,6,7,1],'CD','Sin tope','Las Condes · Huechuraba'],
+['Falafel Republic',R,'20%',[1,2,3],'CD','$20.000','Las Condes'],
+['Marliz Café',R,'20%',[1,2,3],'CD','$50.000','Vitacura'],
+['Antonella Bar',R,'20%',[1,2,3,7],'CD','Sin tope','Vitacura'],
+['Now Restaurant & Pub',R,'20%',[1,2,3,7],'CD','$100.000','Peñalolén'],
+['Amordiscos',R,'20%',[1,2,3,4],'CD','Sin tope','Quinta Normal'],
+['Brontos',R,'20%',[1,2,3,4],'CD','$20.000','La Reina'],
+['De Barrio',R,'40%',[1,2,3,4],'CD','$40.000','Barrio Italia · Providencia'],
+['Mountain Kaffee',R,'20%',[1,2,3,4,5],'CD','Sin tope','Las Condes'],
+['Sabor y Aroma',R,'20%',[1,2,3,4,5],'CD','$20.000','Lo Barnechea'],
+["My Hero's Café",R,'20%',[1,2,3,4,5,6],'CD','Sin tope','Providencia'],
+['Braseritos',R,'20%',[1,3],'CD','Sin tope','Quinta Normal · Santiago'],
 ['Club Gordos',R,'20%',[1,3],'CD','Sin tope','Providencia'],
 ['Fast Not Junk',R,'20%',[1,3],'CD','Sin tope','Las Condes · Providencia · La Florida'],
 ['GRDS',R,'20%',[1,3],'CD','Sin tope','Las Condes · Providencia · La Florida'],
-['Kantu Thai',R,'20%',[1,2,3,4],'CD','$30.000','Providencia'],
-["My Hero's Café",R,'20%',[1,2,3,4,5,6],'CD','Sin tope','Providencia'],
-['Moscowa Restobar',R,'20%',[2,3,4],'CD','Sin tope','Providencia'],
-['Café Meche',R,'20%',[2,3,4,5],'CD','$20.000','Providencia'],
+['Shawarma Club',R,'20%',[1,3],'CD','Sin tope','Quinta Normal · Santiago'],
+['China 365',R,'20%',[1,3,4,5],'CD','Sin tope','Lo Barnechea'],
+['Provincia',R,'20%',[1,5],'CD','$20.000','Las Condes'],
 ['Punto País',R,'20%',[2,3],'CD','$100.000','Ñuñoa'],
 ['Terraza Ibiza',R,'20%',[2,3],'CD','$20.000','Peñaflor'],
-['Vertigo',R,'20%',[4],'CD','Sin tope','Vitacura'],
-['Misoya',R,'20%',[1,2],'CD','$20.000','Recoleta · Las Condes · Maipú'],
-['Sangucherías Gorilas',R,'20%',[1,2],'CD','$30.000','Las Condes · San Miguel'],
+['Moscowa Restobar',R,'20%',[2,3,4],'CD','Sin tope','Providencia'],
+['Café Meche',R,'20%',[2,3,4,5],'CD','$20.000','Providencia'],
+['Bar Porfirio',R,'25%',[2,3,4,5,6],'CD','$50.000','Providencia'],
+['Expendio',R,'25%',[2,3,4,5,6],'CD','$50.000','Providencia'],
+['Impasto Restobar',R,'40%',[3,5],'CD','$40.000','Providencia'],
+['OIA',R,'20%',[5,6],'CD','$20.000','Vitacura'],
 // Café y comida rápida
-['Starbucks',F,'30%',[1],'CDL','Sin tope','Presencial','Bebidas preparadas en barra. Con Lider: solo bebidas calientes, pídelo en caja'],
-['KFC',F,'30%',[1],'CDL','Sin tope','Presencial','Combo Chicken Share Mixto'],
-["McDonald's",F,'40%',[2],'CDL','Sin tope','App McDonald\'s','Compras sobre $12.000, McDelivery o Pide y Retira'],
+['Starbucks',F,'30%',[1],'CDL','Sin tope','Presencial','Bebidas preparadas en barra. Excluye TC AAdvantage. Con Lider: solo crédito, pídelo en caja; no aplica en el aeropuerto'],
+['KFC',F,'30%',[1],'CD','Sin tope','Presencial','Combo Chicken Share Mixto'],
+["McDonald's",F,'40%',[2],'CDL','Sin tope','App McDonald\'s','Compras sobre $12.000, McDelivery o Pide y Retira. Con Lider: solo crédito'],
 ['Juan Valdez',F,'40%',[3],'C','Sin tope','Presencial','Bebidas preparadas en barra'],
-["Wendy's",F,'30%',[3],'CDL','Sin tope','Presencial','Combo Baconator Doble'],
-['Chinawok',F,'30%',[3],'CD','Sin tope','Presencial','Combo Wok 1 Pollo Teriyaki'],
+["Wendy's",F,'30%',[3],'CD','Sin tope','Presencial','Combo Baconator Doble'],
+['Chinawok',F,'30%',[3],'CDL','Sin tope','Presencial','Combo Wok 1 Pollo Teriyaki. Con Lider: pídelo en caja'],
 ['Blackdrop Coffee',F,'20%',[0],'CD','Sin tope','Online o presencial'],
 // Súper y delivery
-['Unimarc · Alvi · Mayorista 10',S,'10%',[0],'D','$10.000','Presencial','Cashback pagando con débito o QR App Bci. Primera compra del mes'],
+['Jumbo.cl',S,'x4',[1],'C','Sin tope','Online','Cashback x4 en BciPlus+ comprando en Jumbo.cl. Excluye TC AAdvantage'],
+['PedidosYa Market',S,'x5',[0],'C','Sin tope','Online','Cashback x5 en BciPlus+. Excluye TC AAdvantage'],
+['Unimarc · Alvi · Mayorista 10',S,'10%',[0],'D','$10.000','Presencial','Cashback pagando con el código QR de la App Bci. Primera compra del mes, hasta agotar stock'],
 ['PedidosYa Market',S,'30%',[0],'C','$8.000','Online','2 usos al mes'],
 ['PedidosYa Plus',S,'1 año',[0],'C','—','Online','Membresía gratis para usuarios nuevos'],
 ['Carnes Premium',S,'30%',[3],'C','Sin tope','Online o presencial'],
-['Mi Coca-Cola',S,'30%',[0],'C','$30.000','Online','Solo del 12 al 18 de octubre',12,18],
+['Mi Coca-Cola',S,'30%',[0],'C','$30.000','Online','Despacho gratis sobre $30.000. Solo del 1 al 6 de diciembre',1,6],
 ['Viña Encierra',S,'20%',[5],'CD','Sin tope','Online o presencial','Todos los vinos. Cupón online ENCIERRA20'],
 // Bencina
 ['Copec',B,'7%',[4],'C','$7.000','App Copec','Cashback. Activa antes en BciPlus+ (App Bci)'],
 // Salud
-['Salcobrand',H,'20%',[0],'CD','Sin tope','Presencial','Primera unidad de productos Mi Salcobrand. Genera el código en su app'],
-['Vitaminlife Salco',H,'30%',[3],'C','Sin tope','Online o presencial','Para online, cupón en la App Bci'],
-['Winkler Nutrition',H,'20%',[3],'C','Sin tope','Online'],
+['Salcobrand',H,'20%',[0],'CDL','Sin tope','Presencial','Primera unidad de productos Mi Salcobrand. Genera el código en su app. Con Lider: solo crédito'],
 ['Hands & Company',H,'20%',[1,2,3],'CD','Sin tope','Presencial','Servicios seleccionados'],
 ['Figurella',H,'30%',[0],'CD','Sin tope','Presencial'],
 ['Kafi Body',H,'15%',[0],'CD','Sin tope','Online','Cupón PLAYERABCI'],
-['RedSalud',H,'$100 mil',[0],'C','—','Presencial','Cashback en implante dental unitario'],
 // Compras
+['Trauko',M,'15%',[1,2],'CD','Sin tope','Online o presencial','Relojes'],
 ['Paula Benítez',M,'30%',[2],'C','$30.000','Online o presencial'],
 ['Puppies & Kittens',M,'20%',[2],'CD','Sin tope','Online o presencial','BCIPELUQUERIAS (peluquería y veterinaria) o BCIPUPPIES (compras sobre $30.000)'],
-['Trial',M,'20%',[3],'CD','Sin tope','Online o presencial'],
-['Canadienne',M,'20%',[3],'CD','Sin tope','Online'],
+['Giani Dafirenze',M,'20%',[3],'C','Sin tope','Presencial','Zapatos y carteras de cuero'],
+['Rapsodia',M,'30%',[3],'C','$60.000','Presencial','Ropa de mujer'],
+['Scalpers',M,'20%',[3],'C','Sin tope','Presencial','Ropa'],
 ['Flores',M,'30%',[3],'CD','Sin tope','Presencial'],
 ['Tessa',M,'15%',[3],'C','Sin tope','Online o presencial'],
 ['La Papelaria',M,'20%',[3],'CD','Sin tope','Online o presencial'],
 ['Mamut',R,'40%',[5],'C','$30.000','Varios locales en Santiago','Restaurant, café y bar. Bci lo publica en Comercios'],
 ['Andesland',M,'30%',[5,6],'C','$30.000','Presencial'],
+['Prüne',M,'30%',[0],'C','$60.000','Online o presencial','Carteras y accesorios. No acumulable. Solo del 17 al 19 de diciembre',17,19],
 ['Cava Morandé',M,'45%',[0],'CD','Sin tope','Online'],
 ['Totto',M,'25%',[0],'CD','Sin tope','Online o presencial','Cupón online TOTTOBCI'],
 ['Mizos',M,'25%',[0],'CD','Sin tope','Online'],
@@ -400,53 +421,52 @@ const DATA=[
 ['Yukids',M,'20%',[0],'CD','Sin tope','Presencial'],
 ['Extra Life',M,'20%',[0],'CD','Sin tope','Online'],
 ['Green Glass',M,'15%',[0],'CD','Sin tope','Online'],
-['Rosalinda',M,'15%',[0],'CD','Sin tope','Online'],
 ['Bebesit',M,'10%',[0],'CD','Sin tope','Online'],
 // Panoramas
-['Cinépolis',P,'50%',[4,5,6,7],'CL','Sin tope','Online o presencial','Entradas 2D. Con Lider: pide el cupón en liderbci.cl, 2 al mes'],
+['Cinépolis',P,'50%',[4,5,6,7],'CD','Sin tope','Online o presencial','Entradas 2D'],
 ['Cinépolis',P,'20%',[0],'C','Sin tope','Presencial','Combo Bci: Box Pop + 2 bebidas medianas'],
 ['Mall Sport',P,'30%',[3],'CD','Sin tope','Presencial','Hasta 30% en entretención'],
 ['Teatro Zoco',P,'30%',[0],'C','Sin tope','Online','Entradas'],
 ['Teatro San Ginés',P,'30%',[0],'CD','Sin tope','Online o presencial','En entradas. También 20% en el Café Bar'],
-['Teatro Municipal de Las Condes',P,'30%',[0],'CD','—','Online o presencial','Entradas'],
 ['Viña Encierra',P,'30%',[5],'CD','Sin tope','Online o presencial','Tours (excluye almuerzo y picnic). Cupón ENCIERRA30'],
-// Lider Bci (tarjeta de crédito Lider Bci), octubre 2026. Condiciones revisadas una por una en liderbci.cl/descuentos
+// Lider Bci (tarjeta de crédito Lider Bci), diciembre 2026. Condiciones revisadas una por una en liderbci.cl/descuentos
 ['Papa Johns',F,'30%',[1,5],'L','$15.000','Online o presencial','Compras sobre $15.000. Online: 6 primeros dígitos de la tarjeta como cupón'],
-['Burger King',F,'40%',[3],'L','$7.000','Presencial','Compras sobre $3.000. Pide el descuento en caja'],
-['Just Burger',F,'40%',[4],'L','$10.000','Online o presencial','Locales, web y app. Online: 6 primeros dígitos. Hasta 500 canjes'],
+['Burger King',F,'40%',[3],'L','$7.000','Presencial','Compras sobre $3.000. Solo crédito. Pide el descuento en caja'],
 ['Tarragona',F,'40%',[4],'L','Sin tope','Presencial','En los locales dentro de Lider. Pide el descuento en caja'],
 ['Buffet Express',F,'20%',[5],'L','Sin tope','Presencial','Total de la boleta. Pide el descuento en caja'],
-['Shell',B,'$100/L',[2],'L','$4.000','App Shell','Descuento por litro pagando en la App Shell. Máximo 2 cargas al mes'],
+['Copec · Lider',B,'$100/L',[2],'L','—','App Copec','Descuento por litro pagando con Lider Bci en la App Copec. No acumulable'],
 ['Lider',S,'6%',[0],'L','—','Online o presencial','Cashback en Pesos Mi Club en Lider, Express, Lider.cl y App. Hasta 200.000 al mes'],
 ['Lider en 3 cuotas',S,'3 cuotas',[0],'L','—','Online o presencial','Precio contado, sin pie ni interés en Lider, Express, Acuenta y Central Mayorista'],
-['Rappi',S,'50%',[0],'L','$6.500','Online','Primera compra, solo usuarios nuevos. Compras sobre $12.000'],
-['Lipigas',S,'15%',[0],'L','Sin tope','Online','Cilindros 5, 11, 11 Plus y 15 kg. Máximo 2 compras al mes. Pide el código en liderbci.cl'],
+['Lipigas',S,'15%',[0],'L','—','Online','Cilindros de 5, 11 y 15 kg en lipigas.cl o LipiApp. Máximo 2 compras al mes. Activa el cupón en liderbci.cl'],
+['Lipigas 15 kg',S,'$7.000',[0],'L','—','Online','Descuento por cilindro de 15 kg en lipigas.cl o LipiApp. Máximo 2 compras al mes. Activa el cupón en liderbci.cl'],
 ['Otros comercios',M,'1%',[0],'L','—','Online o presencial','Cashback en Pesos Mi Club. Excluye súper, combustible y grandes tiendas'],
-['Salcobrand.cl',H,'20%',[0],'L','$10.000','Online','Cashback en productos de la promoción. 1 uso. Solo del 8 al 12 de octubre',8,12],
-['Smart Fit',H,'$29.900',[0],'L','—','Online','Plan Black al mes por 12 meses, matrícula $26.800. Activa el cupón en liderbci.cl'],
-['Clínica Norden',H,'25%',[0],'L','Sin tope','Presencial','Todo el arancel dental, sin laboratorio. Pide el descuento en caja'],
-['Clínica Everest',H,'50%',[0],'L','—','Presencial','1ra y 2da cuota de planes dentales. Limpieza $24.990'],
-['Padre Mariano',H,'60%',[0],'L','—','Presencial','Hasta 60% en especialidades dentales y 70% en ortodoncia. Reserva antes'],
-['Cpech',M,'60%',[0],'L','Sin tope','Online o presencial','+Notas y PAES (2 o más cursos), Orientadores y Exámenes Libres'],
 ['Filadd',M,'20%',[0],'L','Sin tope','Online','Packs preuniversitario y Nota 7. Cupón: 6 primeros dígitos'],
-['Kidzania',P,'30%',[0],'L','—','Online','Entradas, máximo 2 por tarjeta. Cupón: 6 primeros dígitos. No aplica noche de amigos'],
-['Flixbus',V,'15%',[0],'L','Sin tope','Online','Solo en la app Flixbus, con el código único de liderbci.cl'],
-['OK Parking',V,'25%',[0],'L','Sin tope','Online','Reserva online. Cupón: 6 primeros dígitos de la tarjeta'],
+['Salcobrand · Lider',H,'20%',[1,2],'L','$20.000','Presencial','Total de la compra en farmacias. Solo crédito. Excluye vitaminas, dermocosmética, alimentos y otras categorías'],
+['Smart Fit',H,'$29.900',[0],'L','—','Online','Plan Black al mes por 12 meses, inscripción $0. Activa el cupón en liderbci.cl'],
+['Portal de Ortodoncia',H,'75%',[0],'L','—','Presencial','Ortodoncia metálica 75%, especialidades 63%, estética facial 30%. Antonio Varas 445, Providencia. Solo crédito'],
+['Padre Mariano',H,'87%',[0],'L','—','Presencial','Hasta 87% según tratamiento (preventivo niños); limpieza adultos 80%. Clínica dental, solo crédito'],
+['Clínica Everest',H,'50%',[0],'L','—','Presencial','1ra y 2da cuota de planes dentales. Limpieza $24.990'],
+['KidZania',P,'40%',[0],'L','—','Online','Entradas en kidzania.cl, máximo 4 por tarjeta. Cupón: 6 primeros dígitos. No aplica Noche de Amigos'],
+['Chuck E. Cheese',P,'30%',[0],'L','Sin tope','Presencial','Combo Familiar 30% y Play Pass 20%. Activa el cupón en liderbci.cl antes de ir. Hasta agotar 500 códigos'],
+['Family Park',P,'30%',[0],'L','Sin tope','Presencial','2 horas de juego. Activa el cupón en liderbci.cl antes de ir. Hasta agotar 500 códigos'],
+['Flixbus',V,'15%',[0],'L','Sin tope','App Flixbus','Pasajes de bus. Activa el cupón en liderbci.cl y úsalo en la app'],
 ['Rentcars',V,'10%',[0],'L','Sin tope','Online','Arriendo de autos. Código BCI10RENT'],
-['JetSMART · Lider',V,'20%',[0],'L','Sin tope','Online','Rutas nacionales e internacionales, viajes del 19 oct al 18 mar. Código CYBERBCI. Solo del 6 al 9 de octubre',6,9],
-['Despegar',V,'18 o 24',[0],'L','—','Online o presencial','Cuotas sin interés en vuelos nacionales. Solo del 8 al 11 de octubre',8,11],
+['JetSMART · Lider',V,'+10%',[0],'L','—','Online','Adicional al código LOULTIMO, con código MAS10BCI. Viajes del 16 de diciembre al 20 de junio, con fechas excluidas. Solo del 1 al 2 de diciembre',1,2],
 // Viajes
-['JetSMART',V,'30%',[0],'C','Sin tope','Online','Packs Light, Smart y Full. Código: 6 primeros dígitos de tu tarjeta. Con débito: 20%'],
-['JetSMART',V,'+30%',[3],'C','Sin tope','Online','Vuelos desde o hacia Santiago, acumulable con packs. Código BCIMACHC (débito: 20%, BCIMACHD)'],
-['Accor',V,'10%',[0],'CL','—','Online','Pullman, Novotel, Mercure, ibis. +10% si estás en ALL'],
-['Avis · Budget',V,'20%',[0],'C','Sin tope','Online'],
-['Estacionamiento aeropuerto SCL',V,'20%',[0],'C','—','Presencial'],
+['JetSMART',V,'30%',[0],'CL','Sin tope','Online','Packs Light, Smart y Full. Código: 6 primeros dígitos de tu tarjeta. Con débito Bci: 20%. Con Lider: también 3, 6 o 12 cuotas sin interés'],
+['JetSMART',V,'+30%',[3],'C','Sin tope','Online','Vuelos, acumulable con packs. Código BCIMACHC (débito: 20%, BCIMACHD)'],
+['JetSMART en cuotas',V,'3 a 12',[0],'C','—','Online','3, 6 o 12 cuotas sin interés en JetSMART.com'],
+['Viajes Bci',V,'24 cuotas',[0],'C','—','Online','Cuotas sin interés en viajes.bci.cl (Despegar)'],
+['American Airlines',V,'3 a 12',[0],'C','—','Online','Cuotas sin interés. Hasta el 31 de diciembre'],
+['Accor',V,'10%',[0],'C','—','Online','Pullman, Novotel, Mercure, ibis. +10% si estás en ALL'],
+['Avis · Budget',V,'20%',[0],'C','Sin tope','Online','Reserva en abglac.com/bci'],
+['Estacionamiento aeropuerto SCL',V,'20%',[0],'C','$30.000','Online','OK Parking Express, aeropuerto de Santiago'],
 ['Membresía TravelUP',V,'15%',[0],'C','—','Online','Cashback con Classic o Gold. 1 compra al año'],
 ['Cuotas sin interés',V,'3 o 6',[0],'C','—','Todo comercio','En todos los comercios del país con crédito Bci'],
 ];
 // Zonas: 'lit' = cerca de Matanzas (Pichilemu, Santa Cruz); 'stgo' = presencial en Santiago; 'any' = online o cadena con presencia en ambos lados
 const LIT=new Set(['Pichilemu','Santa Cruz']);
-const STGO_CHAINS=new Set(['Burger King','Clínica Norden','Clínica Everest','Padre Mariano','Starbucks','KFC',"McDonald's",'Juan Valdez',"Wendy's",'Chinawok','Hands & Company','Figurella','RedSalud','Flores','Mamut','Andesland','Yukids','Mall Sport','Teatro San Ginés','Teatro Municipal de Las Condes','Estacionamiento aeropuerto SCL','Paula Benítez','Trial','Tessa','La Papelaria','Carnes Premium','Puppies & Kittens','Vitaminlife Salco']);
+const STGO_CHAINS=new Set(['Clínica Everest','Portal de Ortodoncia','Padre Mariano','Starbucks','KFC','McDonald\'s','Juan Valdez','Wendy\'s','Chinawok','Burger King','Hands & Company','Figurella','Flores','Mamut','Andesland','Yukids','Mall Sport','Teatro San Ginés','Paula Benítez','Giani Dafirenze','Rapsodia','Scalpers','Tessa','La Papelaria','Carnes Premium','Puppies & Kittens','Tarragona','Buffet Express','Chuck E. Cheese','Family Park']);
 function zoneOf(it){
   if(it[1]===R) return LIT.has(it[6])?'lit':'stgo';
   if(it[1]===P) return it[0]==='Viña Encierra'?'lit':'stgo';
@@ -454,8 +474,8 @@ function zoneOf(it){
 }
 const ZONES=[['auto','Cerca','Según tu ubicación. Sin ubicación: Santiago lun a mié, Matanzas jue a dom'],['stgo','Stgo','Santiago'],['lit','Matanzas','Matanzas y alrededores'],['all','Todo','Sin filtro de zona']];
 // ---------- Ubicación: zona automática y distancias (solo en el teléfono, no se envía a ningún lado) ----------
-// Coordenadas de lugares con local fijo (Google Maps, oct 2026). Varios locales = varias coordenadas.
-const GEO={"Danés Bar & Restaurant":[[-33.423482,-70.578181]],"La Fabbrica":[[-33.452014,-70.570367],[-33.352185,-70.520025]],"Tigre Bravo":[[-33.481773,-70.75192]],"Lumière Bistró":[[-33.41243,-70.578711]],"Barra de Pickles":[[-33.453114,-70.62786]],"Kleine Kneipe":[[-33.452934,-70.612482],[-33.454354,-70.579909]],"La Casa Vieja":[[-33.384984,-70.55377]],"Lin Lan":[[-33.418449,-70.554107]],"Momiji Ramen":[[-33.4324,-70.64209]],"Calle y Barrio":[[-33.431882,-70.620792]],"Inari Sushi":[[-33.481992,-70.649761]],"PastaMore":[[-33.386139,-70.552801]],"Santa Hamburguesa":[[-33.427952,-70.62079]],"Danubio Azul":[[-33.415588,-70.596499]],"Diksabaa Shawarmas":[[-33.483434,-70.534116]],"La Chimba":[[-33.431506,-70.634752]],"Lao Lao Foods":[[-33.427357,-70.60316]],"The Bistró":[[-33.400276,-70.575395]],"Bar Italia":[[-33.447639,-70.624867]],"Los Vikingos":[[-33.442989,-70.66816]],"Ocean Pacific's":[[-33.441832,-70.668009]],"Raffaella":[[-33.406314,-70.561225]],"Misky Mikuy":[[-33.438099,-70.560913]],"Tres Valles":[[-33.439136,-70.641295]],"Casa Vitalis":[[-33.385637,-70.555655]],"AC Kitchen":[[-33.418111,-70.605614]],"Caoba Bar":[[-33.40265,-70.590132]],"Entre Cavas y Ladrillos":[[-33.482254,-70.649812]],"Guachita Culebra":[[-33.42672,-70.619797]],"Restobar Bravos":[[-33.483434,-70.534116]],"Tera Restoran":[[-33.421925,-70.605244]],"Hijo del Inca":[[-33.438467,-70.559536]],"OIA":[[-33.397282,-70.597966]],"Gueros":[[-33.431331,-70.634523],[-33.453802,-70.59391]],"Hitomi":[[-33.424181,-70.594192]],"Anima Cocktail Lab":[[-33.432357,-70.635077]],"Kechua":[[-33.433623,-70.634753]],"Omar Khayyam":[[-33.425881,-70.640042]],"Wayna":[[-33.541397,-70.570349]],"Al Pesto":[[-33.284597,-70.680216]],"El Club del Ramen":[[-33.389293,-70.61811]],"Oporto":[[-33.414451,-70.594039]],"Rugendas":[[-33.419191,-70.596386]],"Soho Thai":[[-33.389857,-70.540413]],"The Greens":[[-33.41473,-70.597762],[-33.411629,-70.579805]],"Kanpai":[[-34.385197,-72.017317]],"Vino Bello":[[-34.627705,-71.374242]],"Bocas del Mar":[[-34.384936,-72.011924]],"Guayaquil Fusión":[[-33.40594,-70.569845]],"Bar La Trova":[[-33.442803,-70.673032]],"De Barrio":[[-33.448093,-70.624453]],"La Santoría":[[-33.432159,-70.61795]],"Impasto Restobar":[[-33.438147,-70.614261]],"Bar Porfirio":[[-33.434615,-70.616895]],"Expendio":[[-33.434776,-70.616825]],"Zía Bistró & Café":[[-33.351979,-70.512112]],"Sabor y Aroma":[[-33.365392,-70.515635]],"China 365":[[-33.351749,-70.513236]],"Marliz Café":[[-33.382111,-70.546112]],"Zulu Kitchen & Bar":[[-33.401542,-70.594338]],"Club Gordos":[[-33.422895,-70.612456]],"Kantu Thai":[[-33.447183,-70.625132]],"My Hero's Café":[[-33.421412,-70.60967]],"Moscowa Restobar":[[-33.445974,-70.626262]],"Café Meche":[[-33.434792,-70.605208]],"Punto País":[[-33.449231,-70.596569]],"Terraza Ibiza":[[-33.598358,-70.891435]],"Vertigo":[[-33.380657,-70.542216]],"Antonella Bar":[[-33.382369,-70.547115]],"Da Radda":[[-33.410928,-70.579104]],"Mall Sport":[[-33.370609,-70.506775]],"Teatro Zoco":[[-33.358419,-70.517503]],"Teatro San Ginés":[[-33.432646,-70.633624]],"Teatro Municipal de Las Condes":[[-33.416165,-70.595657]],"Viña Encierra":[[-34.482581,-71.502204]],"Kidzania":[[-33.403446,-70.575186]],"El Café Rosa":[[-33.38679,-70.56409]],"Roof Burger":[[-33.386793,-70.564105],[-33.303733,-70.69617],[-33.49117,-70.540136]],"Fast Not Junk":[[-33.427469,-70.618657],[-33.406249,-70.574298]],"GRDS":[[-33.431103,-70.615793],[-33.420313,-70.605572],[-33.542976,-70.569694]],"Misoya":[[-33.430194,-70.643637]],"Sangucherías Gorilas":[[-33.418503,-70.553914],[-33.499574,-70.654352]]};
+// Coordenadas de lugares con local fijo (Google Maps y OpenStreetMap, dic 2026). Varios locales = varias coordenadas.
+const GEO={"Danés Bar & Restaurant":[[-33.423482,-70.578181]],"Tigre Bravo":[[-33.481773,-70.75192]],"Lumière Bistró":[[-33.41243,-70.578711]],"Barra de Pickles":[[-33.453114,-70.62786]],"Kleine Kneipe":[[-33.452934,-70.612482],[-33.454354,-70.579909]],"Momiji Ramen":[[-33.4324,-70.64209]],"Calle y Barrio":[[-33.431882,-70.620792]],"Inari Sushi":[[-33.481992,-70.649761]],"Santa Hamburguesa":[[-33.427952,-70.62079]],"Danubio Azul":[[-33.415588,-70.596499]],"Diksabaa Shawarmas":[[-33.483434,-70.534116]],"La Chimba":[[-33.431506,-70.634752]],"Lao Lao Foods":[[-33.427357,-70.60316]],"The Bistró":[[-33.400276,-70.575395]],"Bar Italia":[[-33.447639,-70.624867]],"Misky Mikuy":[[-33.438099,-70.560913]],"Tres Valles":[[-33.439136,-70.641295]],"Casa Vitalis":[[-33.385637,-70.555655]],"AC Kitchen":[[-33.418163,-70.605695]],"Restobar Bravos":[[-33.483434,-70.534116]],"Hijo del Inca":[[-33.438467,-70.559536]],"OIA":[[-33.397282,-70.597966]],"Gueros":[[-33.431331,-70.634523],[-33.453802,-70.59391]],"Anima Cocktail Lab":[[-33.432357,-70.635077]],"Kechua":[[-33.433623,-70.634753]],"Wayna":[[-33.541397,-70.570349]],"Al Pesto":[[-33.284597,-70.680216]],"El Club del Ramen":[[-33.389293,-70.61811]],"Oporto":[[-33.414451,-70.594039]],"Rugendas":[[-33.419191,-70.596386]],"Kanpai":[[-34.385197,-72.017317]],"Bocas del Mar":[[-34.384936,-72.011924]],"Bar La Trova":[[-33.442803,-70.673032]],"De Barrio":[[-33.448093,-70.624453]],"La Santoría":[[-33.432159,-70.61795]],"Impasto Restobar":[[-33.438147,-70.614261]],"Bar Porfirio":[[-33.434615,-70.616895]],"Expendio":[[-33.434776,-70.616825]],"Sabor y Aroma":[[-33.365392,-70.515635]],"China 365":[[-33.351749,-70.513236]],"Marliz Café":[[-33.382111,-70.546112]],"Club Gordos":[[-33.422895,-70.612456]],"My Hero's Café":[[-33.421412,-70.60967]],"Moscowa Restobar":[[-33.445974,-70.626262]],"Café Meche":[[-33.434792,-70.605208]],"Punto País":[[-33.449231,-70.596569]],"Terraza Ibiza":[[-33.598358,-70.891435]],"Antonella Bar":[[-33.382369,-70.547115]],"Mall Sport":[[-33.370609,-70.506775]],"Teatro Zoco":[[-33.358419,-70.517503]],"Teatro San Ginés":[[-33.432646,-70.633624]],"Viña Encierra":[[-34.482581,-71.502204]],"El Café Rosa":[[-33.38679,-70.56409]],"Roof Burger":[[-33.386793,-70.564105],[-33.303733,-70.69617],[-33.49117,-70.540136]],"Fast Not Junk":[[-33.427469,-70.618657],[-33.406249,-70.574298]],"GRDS":[[-33.431103,-70.615793],[-33.420313,-70.605572],[-33.542976,-70.569694]],"Misoya":[[-33.430194,-70.643637]],"Sangucherías Gorilas":[[-33.418503,-70.553914],[-33.499574,-70.654352]],"Tropicalia Beer Garden":[[-33.395869,-70.58134]],"Cívico":[[-33.443677,-70.654105],[-33.404443,-70.573481]],"Rishtedar":[[-33.420636,-70.603538],[-33.395017,-70.579052],[-33.438095,-70.564832]],"Ruca Bar":[[-33.442745,-70.626875]],"El Quincho del Cacho":[[-33.569207,-70.556785]],"El Taringa":[[-33.395993,-70.581393]],"La Parrilla del Guatón Jerez":[[-33.393534,-70.561937]],"La Loba":[[-34.429184,-72.036506]],"La Foresta Coffee":[[-33.425734,-70.620998]],"Libertario Coffee":[[-33.400495,-70.598353]],"Viasanto":[[-33.415255,-70.596386]],"Nana's Fruit":[[-33.428258,-70.607115],[-33.448743,-70.62674]],"Pascucci":[[-33.417712,-70.601274]],"Bassotto Café":[[-33.402833,-70.570324]]};
 const HOME_PTS={stgo:[-33.4372,-70.6343],lit:[-33.9600,-71.8740]};
 let LOC=null, LOC_STATUS='idle'; // idle | asking | ok | denied | error
 function haversine(a,b){const R=6371,r=Math.PI/180,dLa=(b[0]-a[0])*r,dLo=(b[1]-a[1])*r,s=Math.sin(dLa/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dLo/2)**2;return 2*R*Math.asin(Math.sqrt(s))}
@@ -475,15 +495,20 @@ function distKm(it){
 function fmtKm(d){return d<1?`a ${Math.max(50,Math.round(d*1000/50)*50)} m`:d<10?`a ${d.toFixed(1).replace('.',',')} km`:`a ${Math.round(d)} km`}
 const nearBy=(a,b)=>(distKm(a)??1e9)-(distKm(b)??1e9);
 // Ficha exacta en Google Maps para restaurantes de 25% o más
-const PID={'Danés Bar & Restaurant':'ChIJk96hyhzPYpYR-9UONd0C7XQ','La Fabbrica':'ChIJXR2F_CjLYpYRljg81xsBxXU','Tigre Bravo':'ChIJHzYpOwDDYpYRytnwo6k1Ma8','Barra de Pickles':'ChIJpcDayrXFYpYRSwLoCNTx-vE','Kleine Kneipe':'ChIJMzHAq4_PYpYRqWKg2ifhJd8','La Casa Vieja':'ChIJR0J78TTJYpYRLE2NVQ9_J3s','Lin Lan':'ChIJ9fVJme3OYpYRfcSNwN0BCuE','Momiji Ramen':'ChIJZaZBj9HFYpYRq35pbCyyt8I','Calle y Barrio':'ChIJA72i-rvPYpYRCSb3-4YVTMU','Bar Italia':'ChIJtaoBLXzFYpYRPnjo8EZ_v-g','Danubio Azul':'ChIJN5eDYBXPYpYRUybyuV1Bawg','Diksabaa Shawarmas':'ChIJu19hW7vRYpYRogs20hx2j7c','La Chimba':'ChIJ17T7NgDFYpYRvdW6kiLf524','Lao Lao Foods':'ChIJLWB-9sjPYpYRFchL8FEWJlo','Los Vikingos':'ChIJF0TGo6zFYpYR2yB9TR0pCVg',"Ocean Pacific's":'ChIJI-CYvazFYpYR1FHgot_Sew4','Raffaella':'ChIJ22qudPXPYpYR7PjyA6N4sDI','Misky Mikuy':'ChIJExXBbVrOYpYR6ihei01hD6c','Tres Valles':'ChIJSU1hb_jFYpYRAKLjkb0sqW4','AC Kitchen':'ChIJwbCVvmnPYpYRTvkmmVrUYY8','Caoba Bar':'ChIJgXNai-zPYpYR8PqwRjD1anc','Entre Cavas y Ladrillos':'ChIJ1XTIJBfFYpYRyANzwd8sXUc','Guachita Culebra':'ChIJNUyPthrPYpYRmIkK0gMmdiA','Restobar Bravos':'ChIJCahX__XRYpYRNGaCQvbI5_4','Tera Restoran':'ChIJweVOP2DPYpYRlxnQgsOgtP4','Hijo del Inca':'ChIJ5zok3DbPYpYR9tjwaaXvaXY','OIA':'ChIJM7t_AQDPYpYRxINrCr7lyhM','Anima Cocktail Lab':'ChIJUeCHHADFYpYR3R8ICf8-e0k','Gueros':'ChIJPS9CIMPFYpYR0URtBX8XNk8','Hitomi':'ChIJzcFYcQXPYpYRgYkmAUphgLM','Kechua':'ChIJQdhPVPzFYpYRUIsJLmCzc-U','Omar Khayyam':'ChIJf9deepTFYpYR8oL1_wqzwnA','The Greens':'ChIJ26n59T_PYpYRg07WlVFNAhE','Wayna':'ChIJrSIFWUHRYpYRjMz9mwvpYHY','Al Pesto':'ChIJaS9CN_u4YpYRAxIvVzinak8','El Club del Ramen':'ChIJb_p0Q1TJYpYRarqheOsJ_mQ','Oporto':'ChIJeWjuOj7PYpYRnqxGj6ynhI0','Rugendas':'ChIJBbQv6BTPYpYR4SAU4QzpqSQ','Soho Thai':'ChIJnTMmJP7PYpYR_UEeLlhDojc','The Bistró':'ChIJo_OJFCjPYpYRi_rIBt4Bcnk','De Barrio':'ChIJAS8yjyPFYpYR9CY2GatO1Lo','La Santoría':'ChIJxaT0MnrPYpYR4OY1j9vXVl8','Impasto Restobar':'ChIJ0-k_gDvPYpYRWfMc0ON6IYY','Bar Porfirio':'ChIJA1AhzpbPYpYRcVaHKLdHick','Expendio':'ChIJjRgopLjPYpYRkeMQamQdVoo','Kanpai':'ChIJUSL3MIdZYZYRZ13y_Mp7r2c','Vino Bello':'ChIJ_1WtC1FlZJYRA64JWgwDIp4','Bocas del Mar':'ChIJYy3cHilZYZYROGBNDscXgvY'};
+const PID={'Danés Bar & Restaurant':'ChIJk96hyhzPYpYR-9UONd0C7XQ','Tigre Bravo':'ChIJHzYpOwDDYpYRytnwo6k1Ma8','Barra de Pickles':'ChIJpcDayrXFYpYRSwLoCNTx-vE','Kleine Kneipe':'ChIJMzHAq4_PYpYRqWKg2ifhJd8','Momiji Ramen':'ChIJZaZBj9HFYpYRq35pbCyyt8I','Calle y Barrio':'ChIJA72i-rvPYpYRCSb3-4YVTMU','Bar Italia':'ChIJtaoBLXzFYpYRPnjo8EZ_v-g','Danubio Azul':'ChIJN5eDYBXPYpYRUybyuV1Bawg','Diksabaa Shawarmas':'ChIJu19hW7vRYpYRogs20hx2j7c','La Chimba':'ChIJ17T7NgDFYpYRvdW6kiLf524','Lao Lao Foods':'ChIJLWB-9sjPYpYRFchL8FEWJlo','Misky Mikuy':'ChIJExXBbVrOYpYR6ihei01hD6c','Tres Valles':'ChIJSU1hb_jFYpYRAKLjkb0sqW4','AC Kitchen':'ChIJwbCVvmnPYpYRTvkmmVrUYY8','Restobar Bravos':'ChIJCahX__XRYpYRNGaCQvbI5_4','Hijo del Inca':'ChIJ5zok3DbPYpYR9tjwaaXvaXY','Anima Cocktail Lab':'ChIJUeCHHADFYpYR3R8ICf8-e0k','Gueros':'ChIJPS9CIMPFYpYR0URtBX8XNk8','Kechua':'ChIJQdhPVPzFYpYRUIsJLmCzc-U','Wayna':'ChIJrSIFWUHRYpYRjMz9mwvpYHY','Al Pesto':'ChIJaS9CN_u4YpYRAxIvVzinak8','El Club del Ramen':'ChIJb_p0Q1TJYpYRarqheOsJ_mQ','Oporto':'ChIJeWjuOj7PYpYRnqxGj6ynhI0','Rugendas':'ChIJBbQv6BTPYpYR4SAU4QzpqSQ','The Bistró':'ChIJo_OJFCjPYpYRi_rIBt4Bcnk','De Barrio':'ChIJAS8yjyPFYpYR9CY2GatO1Lo','La Santoría':'ChIJxaT0MnrPYpYR4OY1j9vXVl8','Impasto Restobar':'ChIJ0-k_gDvPYpYRWfMc0ON6IYY','Bar Porfirio':'ChIJA1AhzpbPYpYRcVaHKLdHick','Expendio':'ChIJjRgopLjPYpYRkeMQamQdVoo','Kanpai':'ChIJUSL3MIdZYZYRZ13y_Mp7r2c','Bocas del Mar':'ChIJYy3cHilZYZYROGBNDscXgvY'};
 const DN=['','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
 const DS=['','Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
 const CATS=['Todo',R,F,S,B,H,M,P,V];
 
 // MES VIGENTE: lo único que cambia la actualización mensual además de los datos.
-const MONTH={y:2026,m:10,name:'Octubre',holidays:[12,31],catalog:'https://cdn3.bci.cl/uploads/ef62c6b1-4c59-4aaa-b5f4-e92f32631b9d/original/Cata_logo_de_beneficios_Bci_Oct26.pdf',updated:'2026-10-16'};
+const MONTH={y:2026,m:12,name:'Diciembre',holidays:[8,25],catalog:'https://cdn3.bci.cl/uploads/c1ecb9b0-8ac7-430a-b891-86e7abc04ce4/original/Cata_logo-beneficios-dic-2026.pdf',updated:'2026-12-02'};
 const DIM=new Date(MONTH.y,MONTH.m,0).getDate();
+// Si los datos son de otro mes, la página muestra la fecha real y avisa (nunca inventa la fecha).
+function isStale(){const t=new Date();return !(t.getFullYear()===MONTH.y&&t.getMonth()===MONTH.m-1)}
+function realDateFor(wd){const t=new Date(),tw=t.getDay()||7;return new Date(t.getFullYear(),t.getMonth(),t.getDate()+((wd-tw+7)%7))}
+function staleNote(){const t=new Date();return `<span class="note">Datos de ${MONTH.name.toLowerCase()} ${MONTH.y}: esta página no está al día. Hoy es ${t.toLocaleDateString('es-CL',{weekday:'long',day:'numeric',month:'long'})}. Confirma cada beneficio con el banco antes de pagar.</span>`}
 function dateFor(wd,ref){ // próxima fecha del mes vigente (desde hoy) para ese día de semana
+  if(isStale()) return realDateFor(wd).getDate();
   const base=ref.getMonth()===MONTH.m-1&&ref.getFullYear()===MONTH.y?ref.getDate():1;
   for(let d=base;d<=DIM;d++){const w=new Date(MONTH.y,MONTH.m-1,d).getDay()||7; if(w===wd) return d;}
   for(let d=1;d<=DIM;d++){const w=new Date(MONTH.y,MONTH.m-1,d).getDay()||7; if(w===wd) return d;}
@@ -501,7 +526,7 @@ function applies(it,wd,dateNum,ignoreZone){
   const [, , , days, k, , , , from, to]=it;
   if(!(days.includes(0)||days.includes(wd))) return false;
   if(![...k].some(c=>state.cards.includes(c))) return false;
-  if(from && (dateNum<from||dateNum>to)) return false;
+  if(from && (isStale()||dateNum<from||dateNum>to)) return false;
   return ignoreZone||inZone(it,wd);
 }
 const $=id=>document.getElementById(id);
@@ -546,8 +571,8 @@ function render(){
   renderDays();renderChips();renderWhere();
   renderCards();
   const wd=state.wd, dn=dateFor(wd,now), z=activeZone(wd);
-  $('dayTitle').innerHTML=`${wd===todayWd?'Hoy':DN[wd]} <em>${String(dn).padStart(2,'0')}.${String(MONTH.m).padStart(2,'0')}</em>`;
-  $('notes').innerHTML=MONTH.holidays.includes(dn)?'<span class="note">Feriado: confirma en la App Bci que el beneficio aplique.</span>':'';
+  $('dayTitle').innerHTML=`${wd===todayWd?'Hoy':DN[wd]} <em>${String(dn).padStart(2,'0')}.${String(isStale()?realDateFor(wd).getMonth()+1:MONTH.m).padStart(2,'0')}</em>`;
+  $('notes').innerHTML=isStale()?staleNote():MONTH.holidays.includes(dn)?'<span class="note">Feriado: confirma en la App Bci que el beneficio aplique.</span>':'';
   renderBest(wd,dn);
   const catOk=it=>state.cat==='Todo'||it[1]===state.cat;
   const near=usingGps(wd);
@@ -574,16 +599,14 @@ function render(){
   $('list').innerHTML=order.map(g=>`<section class="group"><h3 class="label"><span>${g}</span><span>${groups[g].length}</span></h3><ul>${groups[g].map(it=>li(it)).join('')}</ul></section>`).join('')+lowHtml+othersHtml;
 }
 // Sitios oficiales verificados; lo que no está aquí abre una búsqueda en Google
-const PANO={'Kidzania':'https://www.liderbci.cl/descuentos/kidzania','Cinépolis':'https://www.cinepolischile.cl','Mall Sport':'https://www.mallsport.cl','Teatro Zoco':'https://www.teatrozoco.cl','Teatro San Ginés':'https://www.sangines.cl','Teatro Municipal de Las Condes':'https://www.tmlascondes.cl','Viña Encierra':'https://www.encierra.cl'};
-// Sitios oficiales verificados el 09-10-2026. Lo que no está aquí no se pudo confirmar y usa "Buscar".
-const SITE={'Salcobrand.cl':'https://salcobrand.cl','Despegar':'https://www.despegar.cl','PedidosYa Market':'https://www.pedidosya.cl','PedidosYa Plus':'https://www.pedidosya.cl','JetSMART':'https://jetsmart.com/cl/es/','Viña Encierra':'https://www.encierra.cl',"McDonald's":'https://www.mcdonalds.cl',
-'Cava Morandé':'https://www.cavamorande.cl','Totto':'https://cl.totto.com/','Mizos':'https://www.mizos.cl','Natura':'https://www.natura.cl','Tribus Home':'https://www.tribushome.cl','Tribus Rugs':'https://www.tribusrugs.cl','Zig Zag':'https://www.zigzag.cl','Vitaminlife Salco':'https://salcobrand.cl','Paula Benítez':'https://www.paulabenitez.cl','Green Glass':'https://www.greenglass.cl','Bebesit':'https://www.bebesit.cl','Canadienne':'https://www.canadienne.cl','Trial':'https://www.trial.cl','Karun':'https://www.anteojoskarun.cl','Rosalinda':'https://www.rosalinda.cl','Avis · Budget':'https://www.avis.cl','Accor':'https://all.accor.com','E-Mobility':'https://www.e-mobility.cl','Tessa':'https://www.tessachile.com/','Kafi Body':'https://kafibody.com/',
-'Flores':'https://www.tiendaflores.cl','Mamut':'https://www.mamutrestaurante.cl','Andesland':'https://andeslandoutdoor.cl','Yukids':'https://www.yukids.cl','Simplit':'https://simplithome.cl','Extra Life':'https://extra-life.cl','La Papelaria':'https://www.papelaria.cl','Puppies & Kittens':'https://pyk.cl','Cpech':'https://www.cpech.cl','Otros comercios':'https://www.liderbci.cl/descuentos/1-porciento-de-devolucion-en-otros-comercios'};
+const PANO={'Cinépolis':'https://www.cinepolischile.cl','Mall Sport':'https://www.mallsport.cl','Teatro Zoco':'https://www.teatrozoco.cl','Teatro San Ginés':'https://www.sangines.cl','Viña Encierra':'https://www.encierra.cl','Chuck E. Cheese':'https://www.chuckecheese.cl','Family Park':'https://familypark.cl','KidZania':'https://santiago.kidzania.com'};
+// Sitios oficiales verificados (oct y 01-11-2026). Lo que no está aquí no se pudo confirmar y usa "Buscar".
+const SITE={'PedidosYa Market':'https://www.pedidosya.cl','PedidosYa Plus':'https://www.pedidosya.cl','JetSMART':'https://jetsmart.com/cl/es/','Viña Encierra':'https://www.encierra.cl','McDonald\'s':'https://www.mcdonalds.cl','Cava Morandé':'https://www.cavamorande.cl','Totto':'https://cl.totto.com/','Mizos':'https://www.mizos.cl','Natura':'https://www.natura.cl','Tribus Home':'https://www.tribushome.cl','Tribus Rugs':'https://www.tribusrugs.cl','Zig Zag':'https://www.zigzag.cl','Paula Benítez':'https://www.paulabenitez.cl','Green Glass':'https://www.greenglass.cl','Bebesit':'https://www.bebesit.cl','Karun':'https://www.anteojoskarun.cl','Avis · Budget':'https://www.avis.cl','Accor':'https://all.accor.com','E-Mobility':'https://www.e-mobility.cl','Tessa':'https://www.tessachile.com/','Kafi Body':'https://kafibody.com/','Flores':'https://www.tiendaflores.cl','Mamut':'https://www.mamutrestaurante.cl','Andesland':'https://andeslandoutdoor.cl','Yukids':'https://www.yukids.cl','Simplit':'https://simplithome.cl','Extra Life':'https://extra-life.cl','La Papelaria':'https://www.papelaria.cl','Puppies & Kittens':'https://pyk.cl','Otros comercios':'https://www.liderbci.cl/descuentos/1-porciento-de-devolucion-en-otros-comercios','Lider':'https://www.lider.cl','Lider en 3 cuotas':'https://www.liderbci.cl/descuentos/3-cuotas-precio-contado-sin-pie-y-sin-intereses','Trauko':'https://traukochile.cl','Rapsodia':'https://www.rapsodia.cl','Jumbo.cl':'https://www.jumbo.cl','Viajes Bci':'https://www.viajes.bci.cl','American Airlines':'https://www.aa.com/homePage.do?locale=es_CL','JetSMART en cuotas':'https://jetsmart.com/cl/es/','Estacionamiento aeropuerto SCL':'https://www.okparking.cl','Filadd':'https://www.liderbci.cl/descuentos/descuento-preu-filadd','Mi Coca-Cola':'https://www.micoca-cola.cl','Giani Dafirenze':'https://gianidafirenze.cl','Scalpers':'https://scalperscompany.com','Prüne':'https://www.paris.cl/prune'};
 // Ficha oficial de cada beneficio Lider Bci (condiciones y cómo canjear).
 const LB='https://www.liderbci.cl/descuentos/';
-const LIDER={'Papa Johns':LB+'papa-johns','Just Burger':LB+'just-burger','Shell':LB+'mi-copiloto','Lider':LB+'6-porciento-de-devolucion-en-lider','Lider en 3 cuotas':LB+'3-cuotas-precio-contado-sin-pie-y-sin-intereses','Rappi':LB+'rappi','Lipigas':LB+'lipigas','Otros comercios':LB+'1-porciento-de-devolucion-en-otros-comercios','Smart Fit':LB+'smart-fit','Cpech':LB+'cpech','Filadd':LB+'descuento-preu-filadd','Kidzania':LB+'kidzania','Flixbus':LB+'flixbus','OK Parking':LB+'ok-parking','Rentcars':LB+'rentcars','JetSMART · Lider':LB+'cyber-jetsmart'};
+const LIDER={'Papa Johns':LB+'papa-johns','Copec · Lider':LB+'copec','Lider':LB+'6-porciento-de-devolucion-en-lider','Lider en 3 cuotas':LB+'3-cuotas-precio-contado-sin-pie-y-sin-intereses','Lipigas':LB+'lipigas','Lipigas 15 kg':LB+'lipigas-2','Otros comercios':LB+'1-porciento-de-devolucion-en-otros-comercios','Filadd':LB+'descuento-preu-filadd','Smart Fit':LB+'smart-fit','KidZania':LB+'kidzania','Chuck E. Cheese':LB+'chuck-e-cheese','Family Park':LB+'family-park','Flixbus':LB+'flixbus','Rentcars':LB+'rentcars','JetSMART · Lider':LB+'black-jetsmart'};
 // Presencial sin dirección única: Maps busca el local más cercano a ti.
-const MAPQ={'Mamut':'Mamut Restaurant','Tarragona':'Tarragona Lider','Buffet Express':'Buffet Express Lider','Unimarc · Alvi · Mayorista 10':'Unimarc','Estacionamiento aeropuerto SCL':'Estacionamiento Aeropuerto Arturo Merino Benítez'};
+const MAPQ={'Mamut':'Mamut Restaurant','Tarragona':'Tarragona Lider','Buffet Express':'Buffet Express Lider','Unimarc · Alvi · Mayorista 10':'Unimarc','Estacionamiento aeropuerto SCL':'Estacionamiento Aeropuerto Arturo Merino Benítez','Chuck E. Cheese':'Chuck E. Cheese','Family Park':'Family Park','Portal de Ortodoncia':'Portal Ortodoncia Antonio Varas 445 Providencia','Padre Mariano':'Clínica Dental Padre Mariano','Salcobrand · Lider':'Salcobrand','Burger King':'Burger King'};
 const UA=navigator.userAgent||'';
 const MCD_APP=/iPhone|iPad|iPod/i.test(UA)?'https://apps.apple.com/cl/app/mcdonalds-ofertas-y-delivery/id1114009187'
   :/Android/i.test(UA)?'https://play.google.com/store/apps/details?id=com.mcdo.mcdonalds':'https://www.mcdonalds.cl';
@@ -654,16 +677,13 @@ function wedge(p,hi){
   const x=c+r*Math.cos(ang), y=c+r*Math.sin(ang), large=f>.5?1:0;
   return `<svg class="glyph${hi?' hi':''}" viewBox="0 0 28 28" aria-hidden="true"><circle class="base" cx="14" cy="14" r="13"/><path class="w" d="M14 14 L14 1 A13 13 0 ${large} 1 ${x.toFixed(2)} ${y.toFixed(2)} Z"/></svg>`;
 }
-// Horarios de Google Maps (oct 2026), lunes a domingo. '' = cerrado. Rangos separados por coma.
+// Horarios de Google Maps (oct 2026; nuevos de nov sin horario), lunes a domingo. '' = cerrado. Rangos separados por coma.
 const W=(a,b,c,d,e,f,g)=>[a,b,c,d,e,f,g];
 const X=(r)=>W(r,r,r,r,r,r,r);
 const HOURS={
 'Danés Bar & Restaurant':W('12:30-22:00','12:30-22:00','12:30-22:00','12:30-23:00','12:30-23:00','12:30-23:00','12:30-22:00'),
-'La Fabbrica':W('09:30-23:00','09:30-23:00','09:30-23:00','09:30-23:00','09:30-00:00','09:30-00:00','09:30-22:00'),
 'Barra de Pickles':W('','12:30-01:00','12:30-01:00','12:30-01:00','12:30-01:00','12:30-01:00','13:00-19:00'),
 'Kleine Kneipe':W('13:00-00:00','13:00-00:00','13:00-00:00','13:00-01:00','13:00-02:00','13:00-01:00','13:00-00:00'),
-'La Casa Vieja':W('12:30-22:00','12:30-22:00','12:30-22:00','12:30-22:00','12:30-22:00','12:30-22:00','12:30-17:00'),
-'Lin Lan':W('11:30-23:00','11:30-23:00','11:30-23:00','11:30-23:00','11:30-23:00','11:30-23:00','11:30-17:00'),
 'Momiji Ramen':W('','12:30-22:00','12:30-22:00','12:30-22:00','12:30-22:00','12:30-22:00','12:30-20:00'),
 'Calle y Barrio':W('','13:00-22:30','13:00-22:30','13:00-23:00','13:00-23:00','13:00-23:00','13:00-17:30'),
 'Bar Italia':W('13:00-22:00','13:00-22:00','13:00-00:00','13:00-00:00','13:00-00:00','13:00-00:00','13:00-20:00'),
@@ -671,38 +691,25 @@ const HOURS={
 'Diksabaa Shawarmas':W('','13:00-23:00','13:00-23:00','13:00-23:00','13:00-23:00','13:00-23:00','13:00-17:00'),
 'La Chimba':W('11:00-01:00','11:00-01:00','11:00-01:00','11:00-02:00','11:00-02:00','11:00-02:00','12:00-22:30'),
 'Lao Lao Foods':W('13:00-00:00','13:00-00:00','13:00-00:00','13:00-00:00','13:00-00:00','13:00-00:00',''),
-'Los Vikingos':X('12:00-23:30'),
-"Ocean Pacific's":W('12:30-23:00','12:30-23:00','12:30-23:00','12:30-23:00','12:00-23:30','12:00-23:30','12:00-22:00'),
-'Raffaella':W('','12:45-23:30','12:45-23:30','12:45-23:30','12:45-23:30','12:45-23:30','12:45-17:00'),
 'Misky Mikuy':W('13:00-16:30,19:00-23:00','13:00-16:30,19:00-23:00','13:00-16:30,19:00-23:00','13:00-16:30,19:00-23:00','13:00-16:30,19:00-23:00','13:00-16:30,19:00-23:00','13:00-16:00'),
 'Tres Valles':W('13:00-22:30','13:00-22:30','13:00-22:30','13:00-22:30','13:00-23:30','13:00-23:30','13:00-21:30'),
-'Caoba Bar':W('19:00-01:00','19:00-01:00','19:00-01:00','19:00-01:30','19:00-02:30','19:00-02:30','19:00-01:00'),
-'Entre Cavas y Ladrillos':W('12:30-23:00','12:30-23:00','12:30-23:00','12:30-23:00','12:30-00:00','12:30-00:00','12:30-18:00'),
-'Guachita Culebra':W('17:00-01:00','17:00-01:00','17:00-01:00','17:00-02:00','17:00-02:00','17:00-02:00',''),
 'Restobar Bravos':W('','18:00-00:00','18:00-00:00','18:00-00:00','17:00-01:00','17:00-01:00',''),
-'Tera Restoran':W('','12:30-22:30','12:30-22:30','12:30-22:30','12:30-22:30','12:30-22:30','12:30-17:30'),
 'Hijo del Inca':W('12:30-23:00','12:30-23:00','12:30-23:00','12:30-23:00','12:30-00:00','12:30-23:00','12:30-18:00'),
-'OIA':W('','','13:00-01:00','13:00-01:00','13:00-01:00','13:00-00:00','13:00-20:00'),
 'Anima Cocktail Lab':W('','18:00-00:00','18:00-00:00','18:00-01:30','18:00-02:30','18:00-02:30','13:00-19:30'),
 'Gueros':W('11:00-00:00','11:00-00:00','11:00-00:00','11:00-01:00','11:00-01:00','11:00-00:00','11:00-23:00'),
-'Hitomi':W('','18:00-23:00','18:00-23:00','18:00-00:00','18:00-00:00','18:00-00:00',''),
 'Kechua':W('12:00-23:00','12:00-23:00','12:00-00:00','12:00-00:00','12:00-01:00','12:00-01:00','12:00-23:00'),
-'Omar Khayyam':W('12:00-21:30','12:00-21:30','12:00-21:30','12:00-21:30','12:00-22:30','12:00-22:30','12:00-16:30'),
-'The Greens':W('07:30-17:00','07:30-17:00','07:30-16:00','07:30-16:00','07:30-16:00','',''),
 'Wayna':W('','12:45-23:00','12:45-23:00','12:45-23:00','12:45-23:00','12:30-23:00',''),
 'Al Pesto':W('13:00-00:00','13:00-00:00','13:00-00:00','13:00-00:30','13:00-00:30','13:00-00:30','13:00-18:30'),
 'Oporto':W('','12:45-23:30','12:45-00:00','12:45-00:00','12:45-00:00','12:45-00:00',''),
 'Rugendas':W('06:30-23:00','06:30-23:00','06:30-23:00','06:30-23:00','06:30-23:00','07:00-23:00','07:00-23:00'),
-'Soho Thai':W('','12:30-22:30','12:30-22:30','12:30-22:30','12:30-23:30','12:30-23:30','12:30-16:30'),
 'The Bistró':W('12:00-23:00','12:00-23:00','12:00-23:00','12:00-23:00','12:00-23:00','12:30-23:00','12:00-23:00'),
 'De Barrio':W('12:30-23:30','12:30-23:30','12:30-23:30','12:30-23:30','12:30-00:00','12:30-00:00','12:30-00:00'),
 'La Santoría':W('13:00-22:00','12:30-01:00','12:30-02:00','12:30-02:30','12:30-03:30','12:30-03:30','14:00-23:00'),
 'Impasto Restobar':W('17:45-01:00','17:45-01:00','17:45-01:00','17:45-01:00','17:45-01:00','12:00-02:00','13:00-20:00'),
 'Bar Porfirio':W('','18:00-02:00','18:00-02:00','18:00-02:00','18:00-02:00','13:30-02:00','13:30-18:00'),
 'Expendio':W('','18:00-02:00','18:00-02:00','18:00-02:00','18:00-02:00','13:30-02:00','13:30-18:00'),
-'Kanpai':X('12:00-01:00'),
-'Vino Bello':W('13:00-17:00,18:00-21:00','13:00-17:00,18:00-21:00','13:00-17:00,18:00-21:00','13:00-17:00,18:00-21:00','13:00-17:00,18:00-21:30','13:00-17:00,18:00-21:30','13:00-17:00,18:00-21:00'),
-'Bocas del Mar':X('12:00-00:00'),
+'Kanpai':W('12:00-01:00','12:00-01:00','12:00-01:00','12:00-01:00','12:00-01:00','12:00-01:00','12:00-01:00'),
+'Bocas del Mar':W('12:00-00:00','12:00-00:00','12:00-00:00','12:00-00:00','12:00-00:00','12:00-00:00','12:00-00:00'),
 };
 const mins=t=>{const [h,m]=t.split(':').map(Number);return h*60+m};
 function ranges(n,wd){
@@ -804,13 +811,13 @@ function renderCards(){
     $('cards').appendChild(b);
   });
 }
-$('appTitle').textContent='Descuentos Bci · '+MONTH.name;
+$('appTitle').textContent='Descuentos Bci · '+MONTH.name+(isStale()?' · desactualizado':'');
 $('srcMonth').textContent=MONTH.name.toLowerCase()+' '+MONTH.y;
 $('srcHol').textContent=MONTH.holidays.length?' ('+MONTH.holidays.join(' y ')+')':'';
 render();
 
 // Auto-actualización de la app instalada (solo en vicentee.github.io): si hay una versión nueva publicada, recarga.
-const BUILD='20261016210000';
+const BUILD='20261202220332';
 function checkUpdate(){
   if(!/github\.io$/.test(location.hostname)) return;
   fetch(location.pathname+'?check='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(h=>{
@@ -821,7 +828,7 @@ function checkUpdate(){
 checkUpdate();
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkUpdate()});
 // ---------- Asistente: responde preguntas con los datos de la página ----------
-const FUEL_PRICE=1490, FUEL_LITERS=40; // referencia: bencina 93 en RM, octubre 2026 (aprox.)
+const FUEL_PRICE=1541, FUEL_LITERS=40; // referencia: bencina 93 en RM, 02-12-2026 (preciocombustible.cl)
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const WEEK={lunes:1,martes:2,miercoles:3,jueves:4,viernes:5,sabado:6,domingo:7};
 const TOPICS=[
@@ -890,7 +897,7 @@ function answer(q,over){
       if(!matchRow(it)) continue;
       if(!cardsOk(k)) continue;
       if(!(d.includes(0)||d.includes(wd))) continue;
-      if(from&&(dn<from||dn>to)) continue;
+      if(from&&(isStale()||dn<from||dn>to)) continue;
       const iz=zoneOf(it); if(z!=='all'&&iz!=='any'&&iz!==z) continue;
       const key=n+'|'+p+'|'+k;
       const every=d.includes(0);
@@ -942,8 +949,6 @@ function answer(q,over){
 // ---------- Intuición: preguntas de aclaración y planes ----------
 // Eventos de compras (fechas anunciadas). La tarea mensual los mantiene al día.
 const EVENTS=[
-  {name:'CyberMonday',from:'2026-10-05',to:'2026-10-07',note:'Bci extendió sus beneficios Cyber hasta el 10 de octubre'},
-  {name:'Black Friday',from:'2026-11-27',to:'2026-11-30',note:'fecha anunciada por BlackFriday.cl'},
 ];
 const WINE_BUY=new Set(['Cava Morandé','Viña Encierra']);
 const WINE_OUT=/vermut|negroni|cava|barrica|vino|bar\b|cocktail|caoba|guachita|anima/;
@@ -1072,7 +1077,7 @@ function nextDay(it){
     const w=((todayWd-1+o)%7)+1, dn=dateFor(w,now);
     const [, , , days, , , , , from, to]=it;
     if(!(days.includes(0)||days.includes(w))) continue;
-    if(from&&(dn<from||dn>to)) continue;
+    if(from&&(isStale()||dn<from||dn>to)) continue;
     return {w,dn};
   }
   return null;
@@ -1200,11 +1205,10 @@ function locate(user){
     add('meta',{name:'apple-mobile-web-app-capable',content:'yes'});
     add('meta',{name:'mobile-web-app-capable',content:'yes'});
     add('meta',{name:'apple-mobile-web-app-status-bar-style',content:'default'});
-    add('meta',{name:'apple-mobile-web-app-title',content:'Bci Oct'});
+    add('meta',{name:'apple-mobile-web-app-title',content:'Bci'});
     add('meta',{name:'theme-color',content:getComputedStyle(document.body).backgroundColor||'#f6f6f4'});
   }catch(e){}
 })();
 </script>
 
-</body>
-</html>
+</body></html>
